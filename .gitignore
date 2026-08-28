@@ -1,0 +1,8 @@
+# Build output
+bin/
+obj/
+
+# Game assemblies - copyright Niceplay Games, must never be committed.
+# Copy these from your own Potion Craft install; see README.
+lib/
+*.dll
